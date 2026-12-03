@@ -6,3 +6,4 @@ openpyxl>=3.1
 nba_api>=1.4
 jupyter
 pyreadr  # optional: only for download_data.py --mirror
+scikit-learn>=1.3
